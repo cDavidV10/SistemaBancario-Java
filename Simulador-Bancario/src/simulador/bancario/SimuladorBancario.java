@@ -24,8 +24,9 @@ public class SimuladorBancario {
         System.out.println("---     SISTEMA BANCARIO     ---");
         System.out.println("1. Depositar");
         System.out.println("2. Retirar");
-        System.out.println("3. Mostrar");
-        System.out.println("4. Salir");
+        System.out.println("3. Mostrar Saldo");
+        System.out.println("4. Ver Historial");
+        System.out.println("5. Salir");
         System.out.print("Seleccione una opcion del menu: ");
         opcionMenu = input.nextInt();
     }
@@ -35,6 +36,7 @@ public class SimuladorBancario {
         // Menu form = new Menu();
         Funciones function = new Funciones();
         double saldo = 0;
+
 
         do {
         menu();
@@ -60,11 +62,14 @@ public class SimuladorBancario {
             System.out.println(String.format("Su saldo total es de $%.2f",
             function.Mostrar()));
             break;
+        case 4:
+            function.VerHistorial();
+            break;
 
         default:
         break;
         }
-        } while (opcionMenu > 0 & opcionMenu < 4);
+        } while (opcionMenu > 0 & opcionMenu < 5);
 
         // form.setVisible(true);
     }
